@@ -1,6 +1,6 @@
 # A Root is Worth a Thousand Words 
 
-**ROOT**  "MEANING"
+**ROOT**  **MEANING**
 
 Acerb = bitter
 
