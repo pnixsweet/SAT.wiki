@@ -796,4 +796,593 @@ indubitable [inˈdju:bitəbəl] adj.不容置疑的
 
 induce [inˈdju:s] v.引起,导致
 
+#LIST 5
+
+indulge [inˈdʌldʒ] v.1.(自我)放纵2.纵容(他人)
+
+industrious [inˈdʌstriəs] adj.勤勉的
+
+ineffectual [ˌini'fektjuəl] adj.无效的
+
+inept [iˈnept] adj.无能的
+
+inequity [in'ekwiti] n.不公平,不平等
+
+inert [iˈnə:t] adj.呆滞的，无活力的
+
+inexorable [inˈeksərəbəl] adj.势不可挡的，无情的
+
+infamous [ˈinfəməs] adj.臭名昭著的
+
+infer [inˈfə:] v.推断
+
+infiltrate [ˈinfiltreit] v.1.渗入2.潜入
+
+infinitesimal [ˌinfiniˈtesiməl] adj.extremlysmall 极其小的
+
+infraction [inˈfrækʃən] n.违背，违法
+
+ingenious [inˈdʒi:niəs] adj.机灵的
+
+ingrate [in'greit] n.忘恩负义之人
+
+inherent [inˈhiərənt] adj.与生俱来的
+
+inimical [iˈnimikəl] adj.有害的
+
+initiate [iˈniʃieit] v.发起
+
+injurious [inˈdʒuəriəs] adj.harmful 有害的
+
+innate [ˌiˈneit] adj.与生俱来的
+
+innocuous [iˈnɔkjuəs] adj.无害的
+
+innovation [ˌinəˈveiʃən] n.创新
+
+inopportune [in'ɔpətju:n] adj.（时机）选择不当的
+
+insatiable [in'seiʃiəbl] adj.贪婪的，不知足的
+
+insightful ['insaitfəl] adj.有洞察力的
+
+insinuate [inˈsinjueit] v.含沙射影
+
+insipid [inˈsipid] adj.乏味的
+
+insolent [ˈinsələnt] adj.傲慢的，无礼的
+
+insolvent [inˈsɔlvənt] adj（. 公司）无偿还能力的，破产的
+
+instigate [ˈinstigeit] v.激起
+
+insular [ˈinsjulə] adj.1.岛的2.狭隘的
+
+insuperable [inˈsju:pərəbəl] adj.（困难）不能克服的
+
+insurgent [inˈsə:dʒənt] n.叛乱者adj.叛乱的
+
+intangible [inˈtændʒəbəl] adj.无形的，看不见摸不着的
+
+integral [ˈintigrəl] adj.必不可少的
+
+integrity [in'tegriti] n.1.（人）正直2.完整
+
+intermittent [ˌintəˈmitənt] adj.sporadic 断断续续的
+
+intervene [ˌintəˈvi:n] v.干涉
+
+intimidate [inˈtimideit] v.恐吓，威胁
+
+intractable [inˈtræktəbəl] adj.温顺的，易驾驭的
+
+intransigent [inˈtrænsidʒənt]adj.stubborn 顽固的
+
+intrepid [inˈtrepid] adj.无畏的
+
+intricate [ˈintrikit] adj.复杂的
+
+intrinsic [inˈtrinsik] adj.内在的，固有的
+
+introspective [ˌɪntrəˈspektɪv] adj.self-examing 自省的
+
+intuition [ˌintjuˈiʃən] n.直觉
+
+inundate ['inʌndeit] v.1.淹没2.使（人）应接不暇
+
+invert [inˈvə:t,ˈinvə:t] v.颠倒
+
+irascible [iˈræsəbəl] adj.易怒的
+
+ironic [aiˈrɔnik] adj.反讽的
+
+irrational [iˈræʃənəl] adj.不理智的
+
+irrelevant [iˈrelivənt] adj.不相关的
+
+irreproachable [iriˈprəutʃəb(ə)l] adj.无可指责的
+
+irresolute [i'rezəlu:t] adj.不坚定的
+
+irreverence [i'revərəns] n.不尊敬
+
+jargon [ˈdʒɑ:gən] n.黑话，行话（贬义）
+
+jocular ['dʒɔkjulə] adj.诙谐的
+
+judicious [dʒu:ˈdiʃəs] adj.明智的
+
+justification [ˌdʒʌstifiˈkeiʃən]n.辩护
+
+kindle [ˈkindl] v.1.点燃2.激起
+
+labyrinth [ˈlæbərinθ] n.迷宫
+
+laconic [ləˈkɔnik] adj.简洁的
+
+lament [ləˈment] v.expresssorrowoversth哀叹
+
+lassitude [ˈlæsitju:d] n.疲惫
+
+laud [lɔ:d] v.称赞
+
+lavish [ˈlæviʃ] adj.奢侈的
+
+legacy [ˈlegəsi] n.遗产
+
+lethargic [le'θɑ:dʒik] adj.昏睡的，无精打采的
+
+levity [ˈleviti] n.轻浮
+
+linger [ˈliŋgə] v.徘徊
+
+listless [ˈlistləs] adj.无精打采的
+
+loathe [ləuð] v.憎恨
+
+lofty [ˈlɔfti] adj.高尚的
+
+loquacious [ləuˈkweiʃəs] adj.话多的
+
+lucid [ˈlu:sid] adj.清晰清澈的
+
+lurid [ˈljuərid] adj.耸人听闻的（贬义）
+
+magnanimous [mægˈnæniməs]adj.大度的
+
+magnate [ˈmægneit] n.大亨
+
+maladroit [ˌmæləˈdrɔit] adj.笨拙的
+
+malevolent [məˈlevələnt] adj.邪恶的
+
+malicious [məˈliʃəs] adj.邪恶的
+
+malign [məˈlain] adj.诽谤，中伤
+
+martinet [ˌma:tiˈnet] n.严格遵守规则之人（贬义）
+
+materialism [məˈtiəriəlizəm]n.物质主义
+
+meager [ˈmi:gə] adj.稀少的
+
+meander [miˈændə] v.1.（河流）蜿蜒2.漫步
+
+medley [ˈmedli] n.1.歌曲串烧2.混合物
+
+meek [mi:k] adj.温和的
+
+melancholy [ˈmelənkəli] adj.忧郁的
+
+mercenary [ˈmə:sinəri] n.雇佣兵adj.唯利是图的
+
+mercurial [mə:ˈkjuəriəl] adj.性情多变的
+
+merger [ˈmə:dʒə] n.合并
+
+methodical [miˈθɔdikəl] adj.有方法的，有条理的
+
+meticulous [ˈkredjuləs] adj.小心的，谨慎的
+
+minute [ˈminit,maiˈnju:t]n.extremlysmall 极其小的
+
+misanthrope [ˈmisənθrəup] n.厌恶人类之人
+
+miserly ['maizəli] adj.吝啬的
+
+misnomer [ˌmis'nəumə] n.用词不当
+
+mitigate [ˈmitigeit] v.缓和
+
+mock [mɔk] v.嘲笑
+
+mollify [ˈmɔlifai] v.平息
+
+#LIST 6
+
+momentous [məuˈmentəs] adj.意义重大的
+
+monotonous [məˈnɔtənəs] adj.单调的，乏味的
+
+morbid [ˈmɔ:bid] adj.病态的
+
+morose [məˈrəus] adj.郁闷的
+
+mundane [mʌnˈdein] adj.平庸的
+
+munificient [mju:ˈnifisənt] adj.非常慷慨的
+
+mutable ['mju:təbl] adj.1.可变的2.多变的
+
+naivete [nɑ:'i:vtei] n.幼稚
+
+nefarious [niˈfeəriəs] adj.臭名昭著的
+
+negate [niˈgeit] v.deny 否认
+
+nonchalant [ˈnɔnʃələnt] adj.漠不关心的
+
+nonentity [nɔˈnentiti] n.1.庸人2.想象的事物
+
+nostalgia [nɔˈstældʒə] n.怀旧
+
+notorious [nəuˈtɔ:riəs] adj.臭名昭著的
+
+novelty [ˈnɔvəlti] n.新颖
+
+novice [ˈnɔvis] n.新手
+
+nuance [ˈnju:ɑ:ns] n.细微的区别
+
+nullify [ˈnʌlifai] v.使…无效
+
+nurture [ˈnə:tʃə] v.养育
+
+obdurate [ˈɔbdjurit] adj.固执的
+
+objective [ɔbˈdʒektiv] n.目标
+
+obliterate [əˈblitəreit] v.抹去
+
+oblivion [əˈbliviən] n.遗忘
+
+oblivious [əˈbliviəs] adj.unaware 未察觉的
+
+obscure [əbˈskjuə] adj.晦涩难懂的v.使模糊
+
+obsequious [əbˈsi:kwiəs] adj.奉承他人的
+
+obsessive [əb'sesiv] adj.迷恋（某事，某物）的
+
+obstinate [ˈɔbstinit] adj.固执的
+
+obtuse [əbˈtju:s] adj.愚钝的
+
+ominous [ˈɔminəs] adj.不吉利的
+
+opaque [əuˈpeik] adj.晦涩难懂的
+
+opportunist ['ɔpətju:nist] n.机会主义者,见风使舵的人
+
+optimal [ˈɔptiməl] adj.最佳的
+
+optimist ['ɔptimist] n.乐观者
+
+opulent [ˈɔpjulənt] adj.富裕的
+
+orator [ˈɔrətə] n.演说者
+
+ornate [ɔ:ˈneit] adj.有复杂装饰的（贬义）
+
+ostentatious [ɔstenˈteiʃəs] adj.爱炫耀的
+
+pacifist ['pæsifist] n.和平主义者
+
+painstaking [ˈpeinzˌteikiŋ] adj.一丝不苟的
+
+paltry [ˈpɔ:ltri] adj.微不足道的
+
+paradigm [ˈpærədaim] n.典范
+
+paradox [ˈpærədɔks] n.悖论，自相矛盾的人或事
+
+paragon [ˈpærəgən] n.典范
+
+parochial [pəˈrəukiəl] adj.1.牧区的2.狭隘的
+
+parody [ˈpærədi] n.（诙谐的）模仿作品
+
+parry [ˈpæri] v.回避
+
+parsimonious [ˌpɑ:siˈməuniəs]adj.吝啬的
+
+partial [ˈpɑ:ʃəl] adj.1.部分的2.有偏见的
+
+partisan [ˈpɑ:tizən,pɑ:tiˈzæn]adj.盲从的，党派的
+
+passive [ˈpæsiv] adj.被动的
+
+paucity [ˈpɔ:siti] n.缺乏
+
+pedantic [pi'dæntik] adj.学究的
+
+penchant [ˈpɔnʃɔn,ˈpentʃənt]n.倾向，偏爱
+
+pensive [ˈpensiv] adj.沉思的
+
+perceptive [pəˈseptiv] adj.感知力强的，敏锐的
+
+perfunctory [pəˈfʌŋktəri] adj.敷衍的
+
+peripheral [pəˈrifərəl] adj.1.外围的2.次要的
+
+perjury [ˈpə:dʒəri] n.伪证
+
+pernicious [pəˈniʃəs] adj.极其有害的
+
+perpetuate [pəˈpetʃueit] v.使…不朽
+
+perturb [pəˈtə:b] v.使（某人）不安
+
+pervasive [pəˈveisiv] adj.有说服力的
+
+pessimism [ˈpesimizəm] n.悲观
+
+petty [ˈpeti] adj.小的，斤斤计较的
+
+petulant [ˈpetʃulənt] adj.易怒的
+
+phenomenal [fiˈnɔminəl] adj.惊人的，非凡的,现象级的
+
+philanthropist [fiˈlænθrəpist] n.慈善家
+
+pious [ˈpaiəs] adj.虔诚的
+
+pitfall [ˈpitfɔ:l] n.trap 陷阱
+
+pithy [ˈpiθi] adj.精髓的，简洁的
+
+pivotal ['pivәtәl] adj.关键的
+
+placate [pləˈkeit] v.安慰，平息
+
+plagiarize [ˈpleidʒərɑiz] v.抄袭
+
+platitude [ˈplætitju:d] n.陈词滥调
+
+plausible [ˈplɔ:zəbəl] adj.可信的
+
+pliant [ˈplaiənt] adj.柔韧的
+
+plight [plait] n.困境
+
+poignant [ˈpɔinjənt] adj.令人心酸的
+
+polemical [pəˈlemikəl] adj.爱抨击他人的
+
+pompous [ˈpɔmpəs] adj.自大的
+
+ponderous [ˈpɔndərəs] adj.笨重的
+
+porous [ˈpɔ:rəs] adj.1.多孔的2.能被渗透的
+
+potent [ˈpəutənt] adj.强有力的
+
+pragmatic [prægˈmætik] adj.注重实效的
+
+prattle [ˈprætl] v.絮叨地说
+
+precarious [priˈkeəriəs] adj.不稳固的，危险的
+
+precedent [ˈpresidənt] n.先例
+
+precipitate [priˈsipiteit] adj.急促的
+
+precipitous [priˈsipitəs] adj.陡峭的
+
+precocious [priˈkəuʃəs] adj.早熟的
+
+predator [ˈpredətə] n.捕猎者
+
+predecessor [ˈpri:disesə] n.前任
+
+predilection [pri:diˈlekʃən] n.倾向，偏爱
+
+preposterous [priˈpɔstərəs] adj.荒谬的
+
+prestige [presˈti:ʒ] n.威望
+
+presumptuous [priˈzʌmptjuəs] adj.傲慢的，无礼的
+
+pretentious [priˈtenʃəs] adj.自大的
+
+prevalent [ˈprevələnt] adj.盛行的，流行的
+
+#LIST 7
+
+problematic [prɑblə`mætɪk] adj.有问题的
+
+proclivity [prəˈklivəti] n.倾向，偏爱
+
+procrastinate [prəuˈkræstineit]v.拖拉，拖延
+
+prodigal [ˈprɔdigəl] adj.奢侈的
+
+prodigious [prəˈdidʒəs] adj.大得令人惊叹的
+
+prodigy [ˈprɔdidʒi] n.天才
+
+profane [prəˈfein] v.亵渎
+
+profligate [ˈprɔfligit] adj.奢侈的，挥霍的
+
+profound [prəˈfaund] adj.深刻的
+
+profuse [prəˈfju:s] adj.大量的，丰富的
+
+proliferate [prəˈlifəreit] v.increaserapidly 激增
+
+prolific [prəˈlifik] adj.多产的
+
+prologue [ˈprəulɔg] n.序言
+
+prophetic [prəˈfetik] adj.预言准确的
+
+propitious [prəˈpiʃəs] adj.吉利的
+
+propriety [prəˈpraiəti] n.得体（proper 的名词）
+
+prosaic [prəuˈzeiik] adj.乏味的
+
+protract [prəˈtrækt] v.拖延
+
+provincial [prəˈvinʃəl] adj.1.省的2.狭隘的
+
+provisional [prəˈviʒənəl] adj.temporary 暂时的
+
+provocative [prəˈvɔkətiv] adj.激怒他人的，挑衅的
+
+proximity [prɔkˈsimiti] n.邻近
+
+prudent [ˈpru:dənt] adj.谨慎的
+
+pugnacious [pʌgˈneiʃəs] adj.好斗的
+
+pungent [ˈpʌndʒənt] adj.刺鼻的
+
+purse [pə:s] n.女士包v.撅(嘴）
+
+qualified [ˈkwɔliˌfaid] adj.1.合格的2.limited
+
+quandary [ˈkwɔndəri] n.窘境，进退两难
+
+quell [kwel] v.镇压
+
+querulous [ˈkwɛrələs] adj.易怒的
+
+quiescent [kwaiˈesənt] adj.静止的，休眠的
+
+rambling [ˈræmbliŋ] adj.杂乱的
+
+rancor [ˈræŋkə] n.憎恨
+
+rant [rænt] v.咆哮
+
+ratify [ˈrætifai] v.签署
+
+raucous [ˈrɔ:kəs] adj.loudandharsh 嘈杂的
+
+raze [reiz] v.摧毁
+
+rebuttal [riˈbʌtl] n.反驳
+
+recalcitrant [riˈkælsitrənt] adj.难驾驭的
+
+recant [riˈkænt] v.放弃（信仰）
+
+receptive [riˈseptiv] adj.open 愿意接受（新思想）的
+
+recluse [riˈklu:s] n.hermit 隐士
+
+recount [riˈkaunt] v.讲述
+
+rectify [ˈrektifai] v.纠正
+
+redundant [riˈdʌndənt] adj.多余的
+
+refute [riˈfju:t] v.驳斥
+
+relegate [ˈreligeit] v.被降级
+
+relevant [ˈreləvənt] adj.相关的
+
+relinquish [riˈliŋkwiʃ] v.放弃（信仰）
+
+relish [ˈreliʃ] v.fullyenjoy
+
+remorse [riˈmɔ:s] n.懊悔
+
+renegade [ˈrenigeid] n.traitor 叛徒
+
+renounce [riˈnauns] v.放弃（信仰）
+
+repel [riˈpel] v.排斥
+
+replete [riˈpli:t] adj.充足的
+
+reprehensible [ˌrepriˈhensəbəl]adj.应受谴责的
+
+repress [riˈpres] v.抑制
+
+reprimand [ˈreprima:nd] v.责备
+
+reproach [riˈprəutʃ] v.责备
+
+reprove [riˈpru:v] v.责备
+
+repudiate [riˈpju:dieit] v.reject 否定，不接受
+
+rescind [riˈsind] v.废除
+
+reserved [riˈzə:vd] adj.矜持的，沉默寡言的
+
+resigned [riˈzaind] adj.顺从的
+
+resolute [ˈrezəlu:t] adj.坚定的
+
+resolve [riˈzɔlv] v.下决心
+
+respite [ˈrespait] n.1.短暂的休息2.缓刑
+
+reticent [ˈretisənt] adj.沉默寡言的
+
+retiring [riˈtaiəriŋ] adj.shy 害羞的
+
+retract [riˈtrækt] v.收回，撤回
+
+reverential [ˈrevərənt] adj.尊敬他人的
+
+rhetorical [ri'tɒ:rikl] adj.修辞的
+
+rigorous [ˈrigərəs] adj.严厉的
+
+robust [rəuˈbʌst] adj.强健的
+
+rudimentary [ˌru:diˈmentəri] adj.基础的
+
+ruthless [ˈru:θləs] adj.无情的
+
+sagacious [səˈgeiʃəs] adj.敏锐的
+
+sage [seidʒ] n.睿智之人，圣人
+
+sanction [ˈsæŋkʃən] n.同意
+
+sanctuary [ˈsæŋktʃuəri] n.圣所，庇护所
+
+sarcasm [ˈsɑ:kæzəm,ˈsɑr-]n.讽刺
+
+satirical [səˈtirikəl] adj.讽刺的
+
+saturate [ˈsætʃəreit] v.使…充满
+
+savory [ˈseivəri] adj.tasteful
+
+scanty [ˈskænti] adj.缺乏的，不足的
+
+scrupulous [ˈskru:pjuləs] adj.严谨的
+
+scrutinize [ˈskru:tinaiz] v.细察
+
+secluded [siˈklu:did] adj.隐遁的，隔绝的
+
+sectarian [sekˈteəriən] adj.宗派的，派系的
+
+sedentary [ˈsedəntəri] adj.久坐的，固定不动的
+
+sequester [siˈkwestə] v..(使)隐退，隐居
+
+serene [siˈri:n] adj.安详的，宁静的
+
+servile [ˈsə:vail] adj.卑屈的，奴隶的
 
