@@ -599,3 +599,201 @@ fundamental [ˌfʌndəˈmentl] adj.基本的
 furtive [ˈfə:tiv] adj.偷偷摸摸的
 
 futile [ˈfju:tail] adj.徒劳的，无用的
+
+#LIST 4 
+
+galvanize [ˈgælvənaiz] v.1.电镀2.激励
+
+garbled [ˈgɑ:bld] adj.confusing,notclear
+
+garrulous [ˈgærələs] adj.絮叨的
+
+genre [ˈʒɔnrə] n.(文学,艺术等的)类型
+
+germane [dʒə:ˈməin] adj.relevant 相关的
+
+glacial ['gleisjəl] adj.1.冰川的，很冷的2.冷冰冰的，冷漠的
+
+glib [glib] adj.油嘴滑舌
+
+glutton [ˈglʌtn] n.贪吃者
+
+gorge [gɔ:dʒ] n.峡谷
+
+grandiose [ˈgrændiəus] adj.overambitious 不切实际的
+
+gratify [ˈgrætifai] v.使满足
+
+gratuitous [grəˈtju:itəs] adj.不受欢迎的，不必要的
+
+gravity [ˈgræviti] n.1.重力2.严重性
+
+gregarious [griˈgeəriəs] adj.1.群居性的2.好交际的
+
+grievance [ˈgri:vəns] n.委屈,抱怨
+
+grudging [ˈgrʌdʒɪŋ] adj.勉强的
+
+guile [gail] n.欺诈
+
+gullible [ˈgʌləbəl] adj.易受欺骗的
+
+hackneyed [ˈhæknid] adj.陈腐的
+
+hallowed [ˈhæləud] adj.神圣的
+
+hamper [ˈhæmpə] v.妨碍
+
+harass [həˈræs] v.骚扰
+
+hardy [ˈhɑ:di] adj.能吃苦耐劳的
+
+haughty [ˈhɔ:ti] adj.自大的
+
+hedonist ['hi:dәunist] n.享乐主义者
+
+heed [hi:d] v.&n.注意
+
+heresy [ˈherisi] n.异端邪说
+
+heterodox [ˈhetərədɔks] adj.异端的,非正统的
+
+heterogeneous [ˌhetərəuˈdʒi:niəs]adj.各式各样的
+
+heyday [ˈheidei] n.全盛时期,青春期
+
+hiatus [haiˈeitəs] n.空隙,裂缝
+
+hierarchy [ˈhaiərɑ:ki] n.等级制度
+
+hinder [ˈhində,ˈhaində]v.阻碍,妨碍
+
+hoard [hɔ:d] v.贮藏,囤积
+
+homogeneous [ˌhɔməˈdʒi:niəs]adj.同种类的,同性质的
+
+hone [həun] v.磨刀
+
+hostile [ˈhɔstail] adj.有敌意的
+
+humane [hju:ˈmein] adj.人道的
+
+husband [ˈhʌzbənd] v.节省,节约
+
+hyperbole [haiˈpə:bəli] n.夸张法
+
+hypocritical [hipəˈkritikəl] adj.伪善的
+
+hypothetical [ˌhɑipəˈθetikəl] adj.假说的
+
+iconoclastic [aiˌkɔnə'klæstik]adj.打破传统的
+
+idiosyncratic [ˌidiəsiŋ'krætik] adj.带有个人癖好的
+
+ignominious [ˌignəˈminiəs] adj.丢脸的
+
+illicit [iˈlisit] adj.illegal 不合法的
+
+illuminate [iˈlju:mineit] v.启发
+
+illusory [iˈlu:səri] adj.虚幻的
+
+imbalance [im'bæləns] n.不公平,不平衡
+
+immaculate [iˈmækjulit] adj.无暇的
+
+immune [iˈmju:n] adj.(有)免疫(力)的
+
+immutable [iˈmju:təbəl] adj.不变的
+
+impair [imˈpeə] v.损害,损伤,削弱
+
+impartial [imˈpɑ:ʃəl] adj.公平的
+
+impassive [imˈpæsiv] adj.面无表情的，冷漠
+
+impeccable [imˈpekəbəl] adj.无瑕疵的
+
+impecunious [ˌimpiˈkju:niəs] adj.贫困的
+
+impede [imˈpi:d] v.阻碍,妨碍
+
+impel [imˈpel] v.推动
+
+imperceptible [ˌimpəˈseptəbəl]adj.察觉不到的
+
+imperious [imˈpiəriəs] adj.专横的
+
+impervious [imˈpə:viəs] adj.1.不透水的;2.不受影响的
+
+impetuous [imˈpetjuəs] adj.冲动的
+
+implausible [im'plɔ:zəbl] adj.不可信的
+
+implement [ˈimplimənt] v.执行
+
+implication [ˌimpliˈkeiʃən] n.含义
+
+implicit [imˈplisit] adj.1.含蓄的2.绝对的
+
+impoverished [im'pɔvəriʃt] adj.贫穷的
+
+impromtu [imˈprɔmptju:] adj.即兴的
+
+impudent [ˈimpjudənt] adj.无礼的
+
+inadvertent [ˌinədˈvə:tənt] adj.非故意的
+
+inane [iˈnein] adj.愚蠢的
+
+inaugurate [iˈnɔ:gjureit] v.1.开创;2.为（新官员或领袖）举行就职典礼 inaugurate the President 
+
+incense [ˈinsens,inˈsens]v.激怒
+
+incentive [inˈsentiv] n.激励
+
+incessant [inˈsesənt] adj.不停的,连续不断的
+
+incidental [ˌinsiˈdentəl] adj.偶然的
+
+incisive [inˈsaisiv] adj.清晰的，一针见血的
+
+incite [inˈsait] v.煽动,鼓动
+
+incline [inˈklain] v.倾向于
+
+inclined [inˈklaind] adj.倾向的
+
+inclusive [inˈklu:siv] adj.1.包括的2.闭区间的
+
+incoherent [ˌinkəuˈhiərənt] adj.(思想,文字)不连贯的
+
+incongruous [inˈkɔŋgruəs] adj.不合调的
+
+inconsequential [inˌkɔnsiˈkwenʃəl]adj.不重要的,微不足道的
+
+incontrovertible [inˌkɔntrəˈvə:təbəl]adj.不容置疑的
+
+incorrigible [inˈkɔridʒəbəl] adj.积习难改的,不可救药的
+
+indefatigable [ˌindiˈfætigəbəl]adj.不屈不挠的
+
+indict [inˈdait] v.控告,起诉,告发
+
+indifferent [inˈdifrənt] adj.冷漠的
+
+indigenous [inˈdidʒənəs] adj.native 本土的
+
+indigent [ˈindidʒənt] adj.贫穷的
+
+indiscriminate [ˌindisˈkriminit] adj.不加选择的
+
+indolent [ˈindələnt] adj.懒惰的
+
+indomitable [inˈdɔmitəbəl] adj.坚韧不拔的
+
+indubitable [inˈdju:bitəbəl] adj.不容置疑的
+
+induce [inˈdju:s] v.引起,导致
+
+
