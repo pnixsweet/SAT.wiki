@@ -396,3 +396,206 @@ disseminate [diˈsemineit] v.散布，传播
 
 dissent [diˈsent] v.不同意
 
+#LIST 3
+
+dissipate [ˈdisipeit] v.浪费
+
+dissonance [ˈdisənəns] n.不和谐
+
+dissuade [diˈsweid] v.劝（某人）不做某事
+
+distant [ˈdistənt] adj.冷淡的
+
+divergent [dai'vә:dʒәnt] adj.有分歧的
+
+diverse [daiˈvə:s] adj.多种多样的
+
+divulge [daiˈvʌldʒ,di-] v.泄漏
+
+doctrine [ˈdɔktrin] n.教义,教条
+
+document [ˈdɔkjumənt] v.1.（用文件等）证明2.记载
+
+dogmatic [dɔgˈmætik] adj.教条的
+
+dormant [ˈdɔ:mənt] adj.冬眠的，静止的
+
+dubious [ˈdju:biəs] adj.怀疑的
+
+duplicity [dju:ˈplisiti] n.欺骗
+
+duration [djuəˈreiʃən] n.持续,持续时间
+
+dutiful ['dju:tifəl] adj.恭敬顺从的,尽职的
+
+ebb [eb] n.退潮,落潮
+
+eccentric [ikˈsentrik] adj.古怪的
+
+eclectic [iˈklektik] adj.兼容并蓄的
+
+eclipse [iˈklips] n.(日,月)食v.超过
+
+effervescent [ˌefə'vesnt] adj.1.冒泡的2.兴奋的
+
+egotistical [ˌegəu'tistikəl] adj.自我主义的
+
+elated [iˈleitid] adj.兴高采烈的
+
+eloquent [ˈeləkwənt] adj.1.雄辩的2.生动的
+
+elusive [iˈlu:siv] adj.1.难以捕捉的2.难懂的
+
+embellish [imˈbeliʃ] v.装饰
+
+emulate [ˈemjuleit] v.仿效
+
+endorse [inˈdɔ:s] v.赞同
+
+enduring [inˈdjuəriŋ] adj.持久的
+
+enervate [ˈenəveit] v.使衰弱
+
+engender [inˈdʒendə] v.产生
+
+enhance [inˈhɑ:ns] v.提高,增加,加强
+
+enigma [iˈnigmə] n.谜,谜一样的人或事
+
+enmity [ˈenmiti] n.敌意,仇恨
+
+enumerate [iˈnju:məreit] v.列举
+
+ephemeral [iˈfemərəl] adj.朝生暮死的,生命短暂的
+
+epic [ˈepik] n.史诗,叙事诗
+
+epicure [ˈepikjuə] n.美食家
+
+episodic [ˌepə'sɔdik] adj.断断续续的
+
+equanimity [ˌi:kwəˈnimiti] n.镇定
+
+equivocal [iˈkwivəkəl] adj.模棱两可的
+
+erratic [iˈrætik] adj.飘忽不定的
+
+erroneous [iˈrəuniəs] adj.错误的,不正确的
+
+erudite [ˈerudait] adj.博学的
+
+esoteric [ˌesəˈterik] adj.秘传的,神秘的
+
+espouse [iˈspauz] v.支持,拥护
+
+esteem [iˈsti:m] n.&v.尊重,敬重
+
+ethereal [iˈθiəriəl] adj.轻巧的，虚无的
+
+eulogy [ˈju:lədʒi] n.颂词,颂歌
+
+euphemism [ˈju:fimizəm] n.婉言,委婉的说法
+
+euphonious [ju:ˈfəuniəs] adj.悦耳的
+
+euphoria [ju:ˈfɔ:riə] n.幸福愉快感
+
+evanescent [ˌevəˈnesənt] adj.短暂的,瞬息的
+
+exacerbate [igˈzæsəbeit] v.加重,恶化
+
+exacting [igˈzæktiŋ] adj.严格的;费力的
+
+exalt [igˈzɔ:lt] v.1.赞美2.提拔
+
+execute [ˈeksikju:t] v.1.处死,处决;2.执行
+
+exemplary [igˈzempləri] adj.模范的;典型的
+
+exemplify [igˈzemplifai] v.是(作为)典型(或榜样);举例证明
+
+exhaustive [igˈzɔ:stiv] adj.详尽的
+
+exhilarating [igˈziləreitiŋ] adj.令人兴奋的
+
+exonerate [igˈzɔnəreit] v.宣布(某人)无罪
+
+expedient [ikˈspi:diənt] adj.权宜的
+
+expedite [ˈekspidait] v.加速
+
+expertise [ˌekspə:ˈti:z] n.专门知识(或技能等),专长
+
+explicit [ikˈsplisit] adj.明确的，清晰的
+
+exploit [ˈeksplɔit] n.功绩
+
+exploit [ˈeksplɔit] v.1.利用,开发2.剥削
+
+expository [eks'pɔzitəri] adj.说明的,解释的
+
+extant [ikˈstænt] adj.现存的
+
+extol [ikˈstɔl] v.赞美
+
+extraneous [ikˈstreiniəs] adj.无关的
+
+extricate [ˈekstrikeit] v.使解脱
+
+exuberant [igˈzju:bərənt] adj.1.枝繁叶茂的2.喜悦的
+
+facile [ˈfæsail] adj.肤浅的
+
+facilitate [fəˈsiliteit] v.使容易
+
+fallacious [fəˈleiʃəs] adj.谬误的
+
+fanatic [fəˈnætik] n.狂热者
+
+fastidious [fæˈstidiəs] adj.难取悦的,挑剔的
+
+feasible [ˈfi:zəbəl] adj.可行的
+
+fervent [ˈfə:vənt] adj.热情的
+
+fickle [ˈfikəl] adj.性情多变的
+
+figurative [ˈfigjurətiv] adj.比喻性的
+
+flagrant [ˈfleigrənt] adj.明目张胆的
+
+flippant [ˈflipənt] adj.轻浮的
+
+florid [ˈflɔrid] adj.华丽的
+
+fluctuate [ˈflʌktʃueit] vi.波动
+
+foolhardy [ˈfu:lhɑ:di] adj.有勇无谋的
+
+foresight [ˈfɔ:sait] n.先见,深谋远虑
+
+forestall [fɔ:ˈstɔ:l] v.预先阻止
+
+forsake [fəˈseik] v.放弃
+
+forthright [ˈfɔ:θrait] adj.直率的
+
+fortuitous [fɔ:ˈtju:itəs] adj.偶然的，幸运的
+
+foster [ˈfɔstə] v.培养,培育
+
+founder [ˈfaundə] v.失败
+
+founder [ˈfaundə] n.创建者
+
+frail [freil] adj.1.虚弱的2.易碎的
+
+frivolous [ˈfrivələs] adj.轻浮的
+
+frugal [ˈfru:gəl] adj.节俭的
+
+fundamental [ˌfʌndəˈmentl] adj.基本的
+
+furtive [ˈfə:tiv] adj.偷偷摸摸的
+
+futile [ˈfju:tail] adj.徒劳的，无用的
