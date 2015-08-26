@@ -1386,3 +1386,198 @@ serene [siˈri:n] adj.安详的，宁静的
 
 servile [ˈsə:vail] adj.卑屈的，奴隶的
 
+#LIST 8
+
+sever [ˈsevə] v.割断
+
+shrewd [ʃru:d] adj.机灵的，精明的
+
+singular [ˈsiŋgjulə] adj.单数的，独一的
+
+skeptical [ˈskeptikəl] adj.怀疑的
+
+slacken [ˈslækən] v.放松
+
+slander [ˈslɑ:ndə] n.诽谤
+
+slothful ['sləuθfəl] adj.怠惰的，懒惰的
+
+sluggish [ˈslʌgiʃ] adj.怠惰的
+
+solemnity [səˈlemniti] n.庄严，肃穆
+
+solicit [səˈlisit] v.乞求
+
+solitude [ˈsɔlitju:d] n.单独
+
+soluble [ˈsɔljub(ə)l] adj.1.可溶的；2.可解决的
+
+somber [ˈsɔmbə] adj.清醒的
+
+sparse [spɑ:s] adj.稀少的
+
+spendthrift [ˈspendˌθrift] adj.浪费的，挥霍无度的
+
+spontaneous [spɔnˈteiniəs] adj.1.自然的2.即兴的
+
+sporadic [spəˈrædik] adj.零星的
+
+spurious [ˈspjuəriəs] adj.伪造的
+
+spurn [spə:n] v.摒弃
+
+squalid [ˈskwɔlid] adj.肮脏的
+
+squander [ˈskwɔndə] v.浪费
+
+stagnant [ˈstægnənt] adj.停滞的
+
+stanza [ˈstænzə] n.(诗)节，段
+
+static [ˈstætik] adj.静态的
+
+steadfast [ˈstedfɑ:st] adj.坚定的
+
+stoical [ˈstəuikəl] adj.坚忍的
+
+strident [ˈstraidənt] adj.刺耳的
+
+strut [strʌt] v.趾高气扬地走
+
+stupefy [ˈstju:pifai] v.(使)惊呆，茫然
+
+subdued [səbˈdju:] adj.1.减弱的2.quiet and unhappy
+
+submissive [səbˈmisiv] adj.服从的
+
+subside [səbˈsaid] v.下降
+
+substantial [səbˈstænʃəl] adj.大量的
+
+substantiate [səbˈstænʃieit] v.证实
+
+subtle [ˈsʌtl] adj.细微的，难以看出的
+
+succinct [səkˈsiŋkt] adj.简洁的
+
+supercilious [ˌsu:pəˈsiliəs] adj.高傲的
+
+superficial [ˌsu:pəˈfiʃəl] adj.肤浅的
+
+superfluous [su:ˈpə:fluəs] adj.多余的，过剩的
+
+suppress [səˈpres] v.压制，镇压
+
+surmount [səˈmaunt] v.克服，战胜(困难）
+
+surpass [səˈpɑ:s] v.超越
+
+surreptitious [ˌsʌrəpˈtiʃəs] adj.鬼鬼祟祟的，保密的
+
+susceptible [səˈseptəbəl] adj.易受影响的
+
+sustain [səˈstein] v.经受，维持
+
+swindler ['swindlə] n.骗子
+
+sycophant [ˈsikəfənt] n.马屁精
+
+symmetry [ˈsimitri] n.对称(性）
+
+taciturn [ˈtæsitə:n] adj.沉默寡言的
+
+taint [teint] n.污点
+
+tangential [tænˈdʒenʃəl] adj.稍稍相关的，离题的
+
+tangible [ˈtændʒəbəl] adj.有形的，看得见摸得着的
+
+tantamount [ˈtæntəmaunt] adj.同等的
+
+tedious [ˈti:diəs] adj.沉闷的，单调乏味的
+
+temper [ˈtempə] v.使缓和
+
+tenacious [tiˈneiʃəs] adj.坚定的
+
+tentative [ˈtentətiv] adj.试探(性)的，暂时性的
+
+terminate [ˈtə:mineit] v.停止
+
+terse [tə:s] adj.简洁的，简明的
+
+threadbare [ˈθredbeə] adj.磨破的
+
+thrive [θraiv] v.兴旺，繁荣
+
+tirade [taiˈreid] n.长篇的批判性演说
+
+torpid [ˈtɔ:pid] adj.迟钝的
+
+tractable [ˈtræktəbəl] adj.温顺的
+
+transcendent [ˌtrænsenˈdentl]adj.卓越的
+
+transient [ˈtrænziənt] adj.短暂的
+
+transparent [trænsˈpeərənt]adj.透明的
+
+trepid ['trepid] adj.惊恐的
+
+trifling [ˈtraifliŋ] adj.琐碎的
+
+trite [trait] adj.陈腐的，陈词滥调的
+
+trivial [ˈtriviəl] adj.琐碎的，不重要的
+
+turbulent [ˈtə:bjulənt] adj.混乱的
+
+turmoil [ˈtə:mɔil] n.骚动，混乱
+
+tyranny [ˈtirəni] n.暴政，专制
+
+undermine [ˌʌndəˈmain] v.削弱，破坏
+
+uniformity [ˌju:niˈfɔ:miti] n.同样，一致
+
+universal [ˌju:niˈvə:səl] adj.普遍的
+
+unwarranted ['ʌn'wɔrəntid] adj.无根据的
+
+usurp [ju:ˈzə:p] v.篡夺，取代
+
+vacillate [ˈvæsileit] v.犹豫
+
+venerate [ˈvenəreit] v.尊敬
+
+veracious [vəˈreiʃəs] adj.诚实的
+
+verbose [və:ˈbəus] adj.冗长的
+
+viable [ˈvaiəbəl] adj.可行的
+
+vigor [ˈvigə] n.活力
+
+vilify [ˈvilifai] v.诽谤，中伤
+
+vindicate [ˈvindikeit] v.澄清
+
+vindicative ['vindikәtiv] adj.辩护的
+
+virtuoso [ˌvə:tʃuˈəusəu] n.音乐大师
+
+virulent [ˈvirulənt] adj.巨毒的，致命的
+
+volatile [ˈvɔlətail] adj.1.挥发性的2.反复无常的
+
+voluble [ˈvɔljubəl] adj.话多的
+
+voluminous [vəˈlu:minəs] adj.1.（衣服）肥大的2.(文字）多的
+
+whimsical [ˈwimzikəl] adj.反复无常的
+
+willful [ˈwilfəl] adj.1.任性的
+
+withhold [wiðˈhəuld] v.1.扣留，保留
+
+zealot [ˈzelət] n.狂热者
